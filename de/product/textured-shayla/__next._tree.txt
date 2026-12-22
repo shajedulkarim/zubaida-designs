@@ -1,4 +1,4 @@
-:HL["/zubaida-designs/_next/static/chunks/3pan4ax-0pf6o.css","style"]
+:HL["/zubaida-designs/_next/static/chunks/0k2ifoad_51bm.css","style"]
 :HL["/zubaida-designs/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/zubaida-designs/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/zubaida-designs/_next/static/media/ae969cdefbbb26e9-s.p.2pzdljxrqcf3h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -10,4 +10,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"textured-shayla","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"product","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"de","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"Rw1GH82LdZQppIo_GLAol","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JnlUvjbfAz_bZAasUkOCl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
