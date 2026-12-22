@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/zubaida-designs/_next/static/chunks/3kd0gwfm-w7nu.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/zubaida-designs/_next/static/chunks/0qgoz-_2r3b-4.js"
+c:"/zubaida-designs/_next/static/chunks/1as3rcfcu5w_2.js"
+d:"/zubaida-designs/_next/static/chunks/3ijb4xdx4e2-0.js"
+e:"/zubaida-designs/_next/static/chunks/3ntnx9ci_1851.js"
+f:"/zubaida-designs/_next/static/chunks/3ty0qy9gcbbwx.js"
+10:I[88557,["$b","$c","$d","$e","$f"],"CheckoutView"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L10",null,{"methods":[{"id":"standard","label":"Standard delivery","price":4.95,"freeFrom":150,"days":[3,5],"verified":false},{"id":"express","label":"Express delivery","price":12.95,"freeFrom":null,"days":[1,2],"verified":false}],"countries":[{"code":"DE","name":"Germany","live":true,"vatRate":0.19},{"code":"AT","name":"Austria","live":false,"vatRate":0.2},{"code":"NL","name":"Netherlands","live":false,"vatRate":0.21},{"code":"BE","name":"Belgium","live":false,"vatRate":0.21},{"code":"FR","name":"France","live":false,"vatRate":0.2},{"code":"DK","name":"Denmark","live":false,"vatRate":0.25},{"code":"SE","name":"Sweden","live":false,"vatRate":0.25},{"code":"GB","name":"United Kingdom","live":false,"vatRate":0.2},{"code":"CH","name":"Switzerland","live":false,"vatRate":0.081}],"payments":[{"id":"card","label":"Credit / debit card","available":false},{"id":"paypal","label":"PayPal","available":false},{"id":"applepay","label":"Apple Pay","available":false},{"id":"googlepay","label":"Google Pay","available":false},{"id":"klarna","label":"Klarna","available":false},{"id":"shopify","label":"Shopify Checkout","available":false}]}],[["$","script","script-0",{"src":"/zubaida-designs/_next/static/chunks/3ty0qy9gcbbwx.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"checkout","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f8f6f1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Checkout — Zubaida Designs"}],["$","meta","1",{"name":"description","content":"Contemporary abayas shaped by the quiet elegance of Oman. Born in Muscat, worn across Europe."}],["$","meta","2",{"name":"application-name","content":"Zubaida Designs"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"Checkout — Zubaida Designs"}],["$","meta","5",{"property":"og:description","content":"Contemporary abayas shaped by the quiet elegance of Oman. Born in Muscat, worn across Europe."}],["$","meta","6",{"property":"og:site_name","content":"Zubaida Designs"}],["$","meta","7",{"property":"og:locale","content":"en_GB"}],["$","meta","8",{"property":"og:image","content":"https://shajedulkarim.github.io/zubaida-designs/og.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Zubaida Designs"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Checkout — Zubaida Designs"}],["$","meta","15",{"name":"twitter:description","content":"Contemporary abayas shaped by the quiet elegance of Oman. Born in Muscat, worn across Europe."}],["$","meta","16",{"name":"twitter:image","content":"https://shajedulkarim.github.io/zubaida-designs/og.jpg"}],["$","meta","17",{"name":"twitter:image:alt","content":"Zubaida Designs"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/icon.svg"}],["$","$L19","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"Rw1GH82LdZQppIo_GLAol"}
+13:null
+1b:true
+9:300
+9:C
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

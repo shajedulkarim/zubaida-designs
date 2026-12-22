@@ -1,0 +1,13 @@
+:HL["/zubaida-designs/_next/static/chunks/3pan4ax-0pf6o.css","style"]
+:HL["/zubaida-designs/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zubaida-designs/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zubaida-designs/_next/static/media/ae969cdefbbb26e9-s.p.2pzdljxrqcf3h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zubaida-designs/_next/static/media/b83a6b6f7e32c9fb-s.p.0waiv1vizwwb5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zubaida-designs/_next/static/media/c88d92cd1256d009-s.p.3yp7td8e17h31.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zubaida-designs/_next/static/media/d236bb4c0caf68e4-s.p.14og3_uq6yls0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/zubaida-designs/_next/static/media/faf223fcebdab05f-s.p.0rrr4v4rsoo3q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"how-an-abaya-should-fall","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"journal","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
+0:{"b":"Rw1GH82LdZQppIo_GLAol","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

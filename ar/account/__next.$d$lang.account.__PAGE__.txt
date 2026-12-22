@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/zubaida-designs/_next/static/chunks/3kd0gwfm-w7nu.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/zubaida-designs/_next/static/chunks/0qgoz-_2r3b-4.js"
+c:"/zubaida-designs/_next/static/chunks/1as3rcfcu5w_2.js"
+d:"/zubaida-designs/_next/static/chunks/3ijb4xdx4e2-0.js"
+e:"/zubaida-designs/_next/static/chunks/3ntnx9ci_1851.js"
+f:"/zubaida-designs/_next/static/chunks/44vbr1c-56a48.js"
+10:I[44503,["$b","$c","$d","$e","$f"],"AccountView"]
+11:I[97367,["$4"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$4"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$4"],"$17"]
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","header",null,{"className":"wrap pb-12 pt-10 md:pb-16 md:pt-20","children":["$undefined",["$","h1",null,{"className":"display display-l mt-5 max-w-5xl text-balance","children":"الحساب"}],"$undefined","$undefined"]}],["$","$L10",null,{}]],[["$","script","script-0",{"src":"/zubaida-designs/_next/static/chunks/44vbr1c-56a48.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+2:[["children",{"s":"account","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":[]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#f8f6f1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"الحساب — Zubaida Designs"}],["$","meta","1",{"name":"description","content":"عبايات معاصرة تستلهم أناقة عُمان الهادئة. وُلدت في مسقط، وتُرتدى في أنحاء أوروبا."}],["$","meta","2",{"name":"application-name","content":"Zubaida Designs"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"property":"og:title","content":"الحساب — Zubaida Designs"}],["$","meta","5",{"property":"og:description","content":"عبايات معاصرة تستلهم أناقة عُمان الهادئة. وُلدت في مسقط، وتُرتدى في أنحاء أوروبا."}],["$","meta","6",{"property":"og:site_name","content":"Zubaida Designs"}],["$","meta","7",{"property":"og:locale","content":"ar_AR"}],["$","meta","8",{"property":"og:image","content":"https://shajedulkarim.github.io/zubaida-designs/og.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Zubaida Designs"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"الحساب — Zubaida Designs"}],["$","meta","15",{"name":"twitter:description","content":"عبايات معاصرة تستلهم أناقة عُمان الهادئة. وُلدت في مسقط، وتُرتدى في أنحاء أوروبا."}],["$","meta","16",{"name":"twitter:image","content":"https://shajedulkarim.github.io/zubaida-designs/og.jpg"}],["$","meta","17",{"name":"twitter:image:alt","content":"Zubaida Designs"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/icon.svg"}],["$","$L19","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"Rw1GH82LdZQppIo_GLAol"}
+13:null
+1b:true
+9:300
+9:C
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"
